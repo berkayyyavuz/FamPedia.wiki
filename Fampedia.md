@@ -4,3 +4,28 @@ you to establish close relationships with ancestors and family members whom you 
 know which family ties you have. With this application, you can easily understand what
 kind of ancestry you come from and which culture you are more inclined to. It is intended
 to be useful for all users. The application uses a database for convenience for your data.
+
+***
+
+## Setup
+* Download setup file .exe (Windows Only)
+* Double click downloaded file and complete setup with given directions during the installation
+* You are ready to go!
+
+## How It Works
+* On the top-left program has a traditional menu
+* You can start with the "Create Family Tree" option
+* There is a sidebar containing features of member and action buttons
+* After completing to enter a member of the family, you will see the family tree!
+* Now you can use sidebar to change focused member
+* Focused member feature a unique way to see relations with the chosen member
+
+
+
+
+
+
+
+
+
+
