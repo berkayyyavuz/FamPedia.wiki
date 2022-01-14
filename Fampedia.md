@@ -33,18 +33,16 @@ to be useful for all users.
 * There is a sidebar containing features of member and action buttons
 
 ***
-
-![](https://ibb.co/1JPf3QS"><img src="https://i.ibb.co/DgvDNWq/Screen-Shot-2022-01-14-at-04-23-05.png)
+![](https://i.ibb.co/DgvDNWq/Screen-Shot-2022-01-14-at-04-23-05.png)
 * After completing to enter a member of the family, you will see the family tree!
 
 ***
-
-![](https://ibb.co/BtFbyCp"><img src="https://i.ibb.co/wRjVSzk/Screen-Shot-2022-01-14-at-04-23-49.png)
+![](https://i.ibb.co/wRjVSzk/Screen-Shot-2022-01-14-at-04-23-49.png)
 * Now you can use the sidebar to change focused member
 * Focused member feature a unique way to see relations with the chosen member
 
 ***
-![](https://ibb.co/ZMR4JW4"><img src="https://i.ibb.co/hmxQMDQ/Screen-Shot-2022-01-14-at-04-25-12.png)
+![](https://i.ibb.co/hmxQMDQ/Screen-Shot-2022-01-14-at-04-25-12.png)
 * You can take a screenshot of the family tree as a photo with one click "Take Photo"
 
 
