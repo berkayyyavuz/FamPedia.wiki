@@ -28,7 +28,7 @@ to be useful for all users.
 
 ***
 
-![](https://ibb.co/5L1vXx0"><img src="https://i.ibb.co/kXG0V67/Screen-Shot-2022-01-14-at-04-19-49.png)
+![](https://i.ibb.co/kXG0V67/Screen-Shot-2022-01-14-at-04-19-49.png)
 * You can start with the "Create Family Tree" option
 * There is a sidebar containing features of member and action buttons
 * After completing to enter a member of the family, you will see the family tree!
