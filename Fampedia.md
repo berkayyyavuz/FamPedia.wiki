@@ -11,6 +11,7 @@ to be useful for all users.
 ## Setup
 ![](https://i.ibb.co/7pnyVKQ/Screen-Shot-2022-01-14-at-04-18-35.png)
 * Download required JDK for run program
+
 ![](https://i.ibb.co/rb0mTj5/Screen-Shot-2022-01-14-at-04-16-32.png)
 * Download setup file .exe (Windows Only)
 * Double click downloaded file and it will directly work
