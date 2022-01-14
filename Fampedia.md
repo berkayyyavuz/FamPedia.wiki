@@ -6,6 +6,8 @@ know which family ties you have. With this application, you can easily understan
 kind of ancestry you come from and which culture you are more inclined to. It is intended
 to be useful for all users.
 
+[DOWNLOAD FAMPEDIA](https://drive.google.com/file/d/1644ZprG5OIoO64S6hRHb0tjY118lbbRZ/view?usp=sharing)
+
 ***
 
 ## Setup
@@ -13,7 +15,7 @@ to be useful for all users.
 * Download required JDK for run program
 
 ![](https://i.ibb.co/rb0mTj5/Screen-Shot-2022-01-14-at-04-16-32.png)
-* Download setup file .exe (Windows Only)
+* Download setup file .exe (Windows Only) -> [DOWNLOAD FAMPEDIA](https://drive.google.com/file/d/1644ZprG5OIoO64S6hRHb0tjY118lbbRZ/view?usp=sharing)
 * Double click downloaded file and it will directly work
 * You are ready to go!
 
