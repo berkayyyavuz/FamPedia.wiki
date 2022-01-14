@@ -13,8 +13,14 @@ to be useful for all users.
 * Double click downloaded file and complete setup with given directions during the installation
 * You are ready to go!
 
+
+***
+
+
 ## How It Works
+
 * On the top-left program has a traditional menu
+![](https://i.ibb.co/V915m80/Screen-Shot-2022-01-14-at-04-15-28.png)
 * You can start with the "Create Family Tree" option
 * There is a sidebar containing features of member and action buttons
 * After completing to enter a member of the family, you will see the family tree!
