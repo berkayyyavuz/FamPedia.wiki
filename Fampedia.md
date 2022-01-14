@@ -1,3 +1,4 @@
+![](https://i.ibb.co/tcjQNpw/android-chrome-192x192.png)
 # Fampedia - Family Tree Application
 The application helps the user to create and edit their own custom family tree. It allows
 you to establish close relationships with ancestors and family members whom you may not
